@@ -1,6 +1,6 @@
 # delivergate-pharmacy-management-system-php
 
-This repository contains the backend project for a pharmacy management system developed for Delivergate by [Udayasooriyan Prabudeva](https://github.com/prabud0401) using PHP Laravel Framework. The system allows for inventory management, customer record maintenance, and user privilege management, adhering to the specified requirements.
+This repository contains the backend project for a pharmacy management system developed for Delivergate by [Prabudeva Udayasooriyan](https://prabud0401.github.io/) using PHP Laravel Framework. The system allows for inventory management, customer record maintenance, and user privilege management, adhering to the specified requirements.
 
 ## GitHub Repository:
 - [GitHub Repository](https://github.com/prabud0401/delivergate-pharmacy-management-system-php.git)
